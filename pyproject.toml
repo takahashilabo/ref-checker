@@ -1,0 +1,19 @@
+[project]
+name = "ref-checker"
+version = "0.1.0"
+description = "Check whether DOIs extracted from bibliography lines resolve successfully."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28,<1.0",
+]
+
+[project.scripts]
+ref-checker = "ref_checker.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
